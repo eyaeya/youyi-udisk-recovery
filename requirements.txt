@@ -1,0 +1,4 @@
+dissect.ntfs==3.16
+pycryptodome==3.23.0
+pycryptoplus==0.0.1
+setuptools>=68

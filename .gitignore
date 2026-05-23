@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本工具的输入与输出通常包含用户私有数据，默认不提交。
+*.raw
+*.img
+*.dd
+*.disk
+hp.disk
+recovered_files/
+recovery_output/
+carve_output/
+carve_runs/
+deep_recovery_runs/
+
+# Rust build output
+target/
+lrw_aes_dump/target/
+
+# Extracted driver can be regenerated from reference/ue.exe.
+hpmobiledisk.sys

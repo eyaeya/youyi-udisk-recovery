@@ -1,0 +1,5 @@
+reference/ue.exe binary
+*.disk binary
+*.raw binary
+*.img binary
+*.dd binary
